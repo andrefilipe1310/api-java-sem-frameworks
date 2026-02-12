@@ -4,15 +4,16 @@ import org.example.dtos.UserCreateDTO;
 import org.example.dtos.UserResponseDTO;
 import org.example.models.User;
 import org.example.repositories.IUserRepository;
+import org.example.services.interfaces.IMapperDTOUserService;
 
 public class UpdateUserService {
 
     private final IUserRepository userRepository;
-    private final MapperDTOUserService mapperDTOUserService;
+    private final IMapperDTOUserService mapperDTOUserService;
 
 
     public UpdateUserService(final IUserRepository userRepository,
-                               final MapperDTOUserService mapperDTOUserService) {
+                               final IMapperDTOUserService mapperDTOUserService) {
         this.mapperDTOUserService = mapperDTOUserService;
         this.userRepository = userRepository;
     }

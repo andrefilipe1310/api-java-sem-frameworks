@@ -3,15 +3,16 @@ package org.example.services;
 import org.example.dtos.UserResponseDTO;
 import org.example.models.User;
 import org.example.repositories.IUserRepository;
+import org.example.services.interfaces.IMapperDTOUserService;
 
 public class FindByIdUserService {
 
     private final IUserRepository userRepository;
-    private final MapperDTOUserService mapperDTOUserService;
+    private final IMapperDTOUserService mapperDTOUserService;
 
 
     public FindByIdUserService(final IUserRepository userRepository,
-                              final MapperDTOUserService mapperDTOUserService) {
+                              final IMapperDTOUserService mapperDTOUserService) {
         this.mapperDTOUserService = mapperDTOUserService;
         this.userRepository = userRepository;
     }

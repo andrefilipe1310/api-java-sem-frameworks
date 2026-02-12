@@ -3,8 +3,9 @@ package org.example.services;
 import org.example.dtos.UserCreateDTO;
 import org.example.dtos.UserResponseDTO;
 import org.example.models.User;
+import org.example.services.interfaces.IMapperDTOUserService;
 
-public class MapperDTOUserService {
+public class MapperDTOUserService implements IMapperDTOUserService {
 
     public MapperDTOUserService(){
 
